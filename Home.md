@@ -1,5 +1,5 @@
 # Artist Statement
-# Conceptual basis
+# Conceptual Basis
 # Technology Overview
 1. Unity
 2. Leap Motion
