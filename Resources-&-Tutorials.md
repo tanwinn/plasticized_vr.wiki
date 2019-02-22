@@ -54,8 +54,6 @@ ProBuilder, ProGrids, and PolyBrush
 
 [Unity forum on apply UV maps on cube using script](https://answers.unity.com/questions/294165/apply-uv-coordinates-to-unity-cube-by-script.html)
 
-[Art Texture Map workflow](https://blog.teamtreehouse.com/asset-workflow-game-art-3d-modeling) - Procedural texturing
-
 [PhoToShop Texture UV Mapping ultimate tutorial](https://www.youtube.com/watch?v=AmzhYvVhjgw)
 
 [Google: Photoshop Create 3D texture map](https://www.google.com/search?client=safari&rls=en&q=Photoshop+create+3d+texture+map&ie=UTF-8&oe=UTF-8)
@@ -66,8 +64,10 @@ ProBuilder, ProGrids, and PolyBrush
 [Graphics](https://docs.unity3d.com/Manual/OptimizingGraphicsPerformance.html)
 
 
+[Art Texture Map workflow](https://blog.teamtreehouse.com/asset-workflow-game-art-3d-modeling) - Using procedural texture map instead of bitmap (Photoshop)
+
 # PBR & Procedural Texture
-PBR = - Physic based rendering
+PBR = Physic based rendering
 
 [PBR Overview by Brackeys](https://www.youtube.com/watch?v=_LaVvGlkBDs)
 
@@ -75,6 +75,7 @@ PBR = - Physic based rendering
 
 [In-depth PBR Guide.PDF by Substance Academy](https://www.allegorithmic.com/pbr-guide)
 
+[Intro to Procedural Textures](http://www.upvector.com/?section=Tutorials&subsection=Intro%20to%20Procedural%20Textures)
 
 # Cinema 4D
 [C4D to Unity](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g/search?query=C4D+to+Unity)
