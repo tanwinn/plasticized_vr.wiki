@@ -1,0 +1,36 @@
+## Physics simulation
+[Cloth tutorial](https://www.youtube.com/watch?v=UK8s7sowxiI)
+
+## Automation & Generation
+[Object pooling](https://www.youtube.com/watch?v=tdSmKaJvCoA&index=15&list=PLPV2KyIb3jR5qEyOlJImGFoHcxg9XUQci)
+
+
+## Post-processing
+[Rendering Wireframes in Unity 3D](https://gamedevhappens.wordpress.com/2014/03/18/rendering-wireframes-in-unity-3d/)
+
+[Real-time Lighting](https://www.youtube.com/watch?v=wwm98VdzD8s)
+
+## Texture & UV Mapping (after animation)
+[Unity Documentation](https://docs.unity3d.com/Manual/Shaders.html)
+[Unity discussion forum on UV Maps](https://forum.unity.com/threads/how-to-make-uv-maps.224634/)
+
+[Unity forum on apply UV maps on cube using script](https://answers.unity.com/questions/294165/apply-uv-coordinates-to-unity-cube-by-script.html)
+
+[Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
+
+[PhoToShop Texture UV Mapping ultimate tutorial](https://www.youtube.com/watch?v=AmzhYvVhjgw)
+
+[Google: Photoshop Create 3D texture map](https://www.google.com/search?client=safari&rls=en&q=Photoshop+create+3d+texture+map&ie=UTF-8&oe=UTF-8)
+
+[UV unwrap for C4D](https://www.youtube.com/watch?v=MhF-q2wbGEQ)
+
+## Cinema 4D
+[Pinterest](https://www.pinterest.com/pin/511017888957405382/?lp=true)
+[Workflow](https://www.youtube.com/watch?time_continue=1&v=QxDVD82LZXs)
+[Water simulation](https://www.youtube.com/watch?v=QmOG1OI4hww)
+[Balloon modeling & animation](https://vimeo.com/75538137)
+
+[Landscape modeling & redering](https://www.youtube.com/watch?v=I4mEQ-I3QLI)
+
+## Sketch Up
+https://3dwarehouse.sketchup.com/model/1101b8e60b13bb3c8a50c06e5f8c0209/Barrel-Boxes-Grain-Sack
