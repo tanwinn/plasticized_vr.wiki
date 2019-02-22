@@ -3,10 +3,14 @@
 
 [Mike Agler on VR User Interface Design](https://www.youtube.com/watch?v=id86HeV-Vb8)
 
-## Physics simulation
-[Cloth tutorial](https://www.youtube.com/watch?v=UK8s7sowxiI)
+## Physics & Natural simulation
+[Cloth simulation](https://www.youtube.com/watch?v=UK8s7sowxiI)
 
 [Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
+
+[Flickering Light] https://forum.unity.com/threads/flickering-light.4988/
+
+[HingeJoint & FixedJoint for Door Mechanism](https://docs.unity3d.com/Manual/class-HingeJoint.html)
 
 ## Time & Frame Rate
 [Unity](https://docs.unity3d.com/Manual/TimeFrameManagement.html)
@@ -14,9 +18,17 @@
 ## Automation & Generation
 [Object pooling](https://www.youtube.com/watch?v=tdSmKaJvCoA&index=15&list=PLPV2KyIb3jR5qEyOlJImGFoHcxg9XUQci)
 
+[Advanced & More natural object Spawner](https://catlikecoding.com/unity/tutorials/object-pools/)
 
-## Post-processing
+## Sound + Visual Effects
 [Rendering Wireframes in Unity 3D](https://gamedevhappens.wordpress.com/2014/03/18/rendering-wireframes-in-unity-3d/)
+
+[Unity Tutorial on Sound Effects](https://unity3d.com/learn/tutorials/topics/audio/sound-effects-scripting?playlist=17117)
+
+## Lighting
+[Lighting Overview & Baked Lighting](https://www.youtube.com/watch?v=VnG2gOKV9dw)
+
+[Volumetric Lighting](https://www.youtube.com/watch?v=H5v_X1k02U)
 
 [Real-time Lighting](https://www.youtube.com/watch?v=wwm98VdzD8s)
 
