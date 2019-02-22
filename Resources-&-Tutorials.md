@@ -52,6 +52,8 @@ ProBuilder, ProGrids, and PolyBrush
 
 [Unity forum on apply UV maps on cube using script](https://answers.unity.com/questions/294165/apply-uv-coordinates-to-unity-cube-by-script.html)
 
+[Art Texture Map workflow](https://blog.teamtreehouse.com/asset-workflow-game-art-3d-modeling) - Procedural texturing
+
 [PhoToShop Texture UV Mapping ultimate tutorial](https://www.youtube.com/watch?v=AmzhYvVhjgw)
 
 [Google: Photoshop Create 3D texture map](https://www.google.com/search?client=safari&rls=en&q=Photoshop+create+3d+texture+map&ie=UTF-8&oe=UTF-8)
