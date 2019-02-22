@@ -1,4 +1,4 @@
-## People that knows what they're talking about
+# People that knows what they're talking about
 … Most of the time
 
 [Brackeys for Unity](https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA)
@@ -8,10 +8,10 @@
 [DIGITAL MEAT on Cinema4D (Haven't tested them)](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g)
 
 # Unity
-## Modeling (essentials)
+### Modeling (essentials)
 ProBuilder, ProGrids, and PolyBrush
 
-## Physics & Natural simulation
+### Physics & Natural simulation
 [Unity's Documentation](https://docs.unity3d.com/Manual/Physics3DReference.html) of Physic components for different physic mechanism and simulation
 
 [Cloth simulation](https://www.youtube.com/watch?v=UK8s7sowxiI)
@@ -22,27 +22,27 @@ ProBuilder, ProGrids, and PolyBrush
 
 [HingeJoint & FixedJoint for Door Mechanism](https://docs.unity3d.com/Manual/class-HingeJoint.html)
 
-## Time & Frame Rate
+### Time & Frame Rate
 [Unity](https://docs.unity3d.com/Manual/TimeFrameManagement.html)
 
-## Automation & Generation
+### Automation & Generation
 [Object pooling](https://www.youtube.com/watch?v=tdSmKaJvCoA&index=15&list=PLPV2KyIb3jR5qEyOlJImGFoHcxg9XUQci)
 
 [Advanced & More natural object Spawner](https://catlikecoding.com/unity/tutorials/object-pools/)
 
-## Sound + Visual Effects
+### Sound + Visual Effects
 [Rendering Wireframes in Unity 3D](https://gamedevhappens.wordpress.com/2014/03/18/rendering-wireframes-in-unity-3d/)
 
 [Unity Tutorial on Sound Effects](https://unity3d.com/learn/tutorials/topics/audio/sound-effects-scripting?playlist=17117)
 
-## Lighting
+### Lighting
 [Lighting Overview & Baked Lighting](https://www.youtube.com/watch?v=VnG2gOKV9dw)
 
 [Volumetric Lighting](https://www.youtube.com/watch?v=H5v_X1k02U)
 
 [Real-time Lighting](https://www.youtube.com/watch?v=wwm98VdzD8s)
 
-## Texture & UV Mapping (after animation)
+### Texture & UV Mapping (after animation)
 [Unity Documentation](https://docs.unity3d.com/Manual/Shaders.html)
 
 [Unity discussion forum on UV Maps](https://forum.unity.com/threads/how-to-make-uv-maps.224634/)
@@ -64,11 +64,20 @@ ProBuilder, ProGrids, and PolyBrush
 
 [Workflow](https://www.youtube.com/watch?time_continue=1&v=QxDVD82LZXs)
 
+[Rope Modeling](https://www.youtube.com/watch?v=XaAycjVy89A)
+
 [Water simulation](https://www.youtube.com/watch?v=QmOG1OI4hww)
 
 [Balloon modeling & animation](https://vimeo.com/75538137)
 
 [Landscape modeling & redering](https://www.youtube.com/watch?v=I4mEQ-I3QLI)
 
-## 3D Models in SketchUp
+# Leap Motion
+[Unity Modules](https://leapmotion.github.io/UnityModules/index.html) - Getting started with Core & Interaction Engine to implement Leap Rig to Unity
+
+[Namespace & Class Documentation](https://leapmotion.github.io/UnityModules/annotated.html)
+
+[Using Leap API in Unity Editor](https://www.youtube.com/watch?v=Wh3YK2OcI4M&list=PLnTTrMDXCsLpjeAYUXdgcpuGBWZSp7vyS) - Getting started with gestural recognition & gestural commands
+
+#### 3D Models in SketchUp
 https://3dwarehouse.sketchup.com/model/1101b8e60b13bb3c8a50c06e5f8c0209/Barrel-Boxes-Grain-Sack
