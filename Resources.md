@@ -8,6 +8,9 @@
 
 [Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
 
+## Time & Frame Rate
+[Unity](https://docs.unity3d.com/Manual/TimeFrameManagement.html)
+
 ## Automation & Generation
 [Object pooling](https://www.youtube.com/watch?v=tdSmKaJvCoA&index=15&list=PLPV2KyIb3jR5qEyOlJImGFoHcxg9XUQci)
 
