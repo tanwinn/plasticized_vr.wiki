@@ -1,6 +1,6 @@
 # Artist Statement
 # Conceptual Basis
-# Technology Overview
+# Technology Overview & Getting Started
 1. Virtual Reality
 2. HTC Vive
 3. Leap Motion
