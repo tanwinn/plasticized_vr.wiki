@@ -3,6 +3,7 @@
 
 ## Physics simulation
 [Cloth tutorial](https://www.youtube.com/watch?v=UK8s7sowxiI)
+[Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
 
 ## Automation & Generation
 [Object pooling](https://www.youtube.com/watch?v=tdSmKaJvCoA&index=15&list=PLPV2KyIb3jR5qEyOlJImGFoHcxg9XUQci)
@@ -18,8 +19,6 @@
 [Unity discussion forum on UV Maps](https://forum.unity.com/threads/how-to-make-uv-maps.224634/)
 
 [Unity forum on apply UV maps on cube using script](https://answers.unity.com/questions/294165/apply-uv-coordinates-to-unity-cube-by-script.html)
-
-[Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
 
 [PhoToShop Texture UV Mapping ultimate tutorial](https://www.youtube.com/watch?v=AmzhYvVhjgw)
 
@@ -37,5 +36,5 @@
 
 [Landscape modeling & redering](https://www.youtube.com/watch?v=I4mEQ-I3QLI)
 
-## Sketch Up
+## 3D Models in SketchUp
 https://3dwarehouse.sketchup.com/model/1101b8e60b13bb3c8a50c06e5f8c0209/Barrel-Boxes-Grain-Sack
