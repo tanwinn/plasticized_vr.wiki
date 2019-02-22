@@ -1,4 +1,4 @@
-# People that knows what they're talking about
+# People that know what they're talking about
 … Most of the time
 
 [Brackeys for Unity Beginner](https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA)
@@ -8,6 +8,8 @@
 [Mike Agler on VR User Interface Design](https://www.youtube.com/watch?v=id86HeV-Vb8)
 
 [DIGITAL MEAT on Cinema4D (Haven't tested them)](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g)
+
+[Substance Academy for Procedural texturing](https://academy.allegorithmic.com)
 
 # Unity
 ### Modeling (essentials)
@@ -58,12 +60,21 @@ ProBuilder, ProGrids, and PolyBrush
 
 [Google: Photoshop Create 3D texture map](https://www.google.com/search?client=safari&rls=en&q=Photoshop+create+3d+texture+map&ie=UTF-8&oe=UTF-8)
 
-[PBR](https://www.youtube.com/watch?v=_LaVvGlkBDs) - Physics Based Rendering & Photorealistic Textures in Unity Overview
-
 ### Performance check 
 [Getting started with Performance benchmarking](https://blogs.unity3d.com/2018/09/25/performance-benchmarking-in-unity-how-to-get-started/)
 
 [Graphics](https://docs.unity3d.com/Manual/OptimizingGraphicsPerformance.html)
+
+
+# PBR & Procedural Texture
+PBR = - Physic based rendering
+
+[PBR Overview by Brackeys](https://www.youtube.com/watch?v=_LaVvGlkBDs)
+
+[PBR Workflow Overview by Substance (Procedural texture) for Unity](https://www.youtube.com/watch?time_continue=81&v=ueC2qGzWrgQ)
+
+[In-depth PBR Guide.PDF by Substance Academy](https://www.allegorithmic.com/pbr-guide)
+
 
 # Cinema 4D
 [C4D to Unity](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g/search?query=C4D+to+Unity)
