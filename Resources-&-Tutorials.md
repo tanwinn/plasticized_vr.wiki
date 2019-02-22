@@ -57,6 +57,11 @@ ProBuilder, ProGrids, and PolyBrush
 
 [PBR](https://www.youtube.com/watch?v=_LaVvGlkBDs) - Physics Based Rendering & Photorealistic Textures in Unity Overview
 
+### Performance check 
+[Getting started with Performance benchmarking](https://blogs.unity3d.com/2018/09/25/performance-benchmarking-in-unity-how-to-get-started/)
+
+[Graphics](https://docs.unity3d.com/Manual/OptimizingGraphicsPerformance.html)
+
 # Cinema 4D
 [C4D to Unity](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g/search?query=C4D+to+Unity)
 
