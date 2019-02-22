@@ -5,6 +5,9 @@
 
 [Mike Agler on VR User Interface Design](https://www.youtube.com/watch?v=id86HeV-Vb8)
 
+## Modeling in Unity (essentials)
+ProBuilder, ProGrids, and PolyBrush
+
 ## Physics & Natural simulation
 [Unity's Documentation](https://docs.unity3d.com/Manual/Physics3DReference.html) of Physic components for different physic mechanism and simulation
 
