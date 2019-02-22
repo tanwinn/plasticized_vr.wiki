@@ -8,7 +8,7 @@
 
 [Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
 
-[Flickering Light] https://forum.unity.com/threads/flickering-light.4988/
+[Flickering Light](https://forum.unity.com/threads/flickering-light.4988/)
 
 [HingeJoint & FixedJoint for Door Mechanism](https://docs.unity3d.com/Manual/class-HingeJoint.html)
 
