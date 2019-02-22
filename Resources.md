@@ -4,6 +4,8 @@
 [Mike Agler on VR User Interface Design](https://www.youtube.com/watch?v=id86HeV-Vb8)
 
 ## Physics & Natural simulation
+[Unity's Documentation](https://docs.unity3d.com/Manual/Physics3DReference.html) of Physic components for different physic mechanism and simulation
+
 [Cloth simulation](https://www.youtube.com/watch?v=UK8s7sowxiI)
 
 [Floating object - Buoyancy simulation](https://www.youtube.com/watch?v=FtcdkfvrQv0)
