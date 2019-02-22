@@ -1,4 +1,6 @@
-## People with good tutorials
+## People that knows what they're talking about
+… Most of the time
+
 [Brackeys for Unity](https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA)
 
 [Mike Agler on VR User Interface Design](https://www.youtube.com/watch?v=id86HeV-Vb8)
