@@ -5,7 +5,10 @@
 
 [Mike Agler on VR User Interface Design](https://www.youtube.com/watch?v=id86HeV-Vb8)
 
-## Modeling in Unity (essentials)
+[DIGITAL MEAT on Cinema4D (Haven't tested them)](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g)
+
+# Unity
+## Modeling (essentials)
 ProBuilder, ProGrids, and PolyBrush
 
 ## Physics & Natural simulation
@@ -50,12 +53,14 @@ ProBuilder, ProGrids, and PolyBrush
 
 [Google: Photoshop Create 3D texture map](https://www.google.com/search?client=safari&rls=en&q=Photoshop+create+3d+texture+map&ie=UTF-8&oe=UTF-8)
 
-[UV unwrap for C4D](https://www.youtube.com/watch?v=MhF-q2wbGEQ)
-
 [PBR](https://www.youtube.com/watch?v=_LaVvGlkBDs) - Physics Based Rendering & Photorealistic Textures in Unity Overview
 
-## Cinema 4D
+# Cinema 4D
+[C4D to Unity](https://www.youtube.com/channel/UCO6OY-FbXEODnJ0gW518R6g/search?query=C4D+to+Unity)
+
 [Pinterest](https://www.pinterest.com/pin/511017888957405382/?lp=true)
+
+[UV unwrap for C4D](https://www.youtube.com/watch?v=MhF-q2wbGEQ)
 
 [Workflow](https://www.youtube.com/watch?time_continue=1&v=QxDVD82LZXs)
 
